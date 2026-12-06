@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+        <title> html form</title>
+</head>
+<body>
+ <form action="https://www.facebook.com/">
+    
+    <label for="name"> 
+        Անուն
+    </label>
+<p><input type="text" name="name" placeholder="Գրեք ձեր անունը"></p>
+<p><label for="Email"> Email </label></p>
+<p> <input type="email" placeholder="Գրեք ձեր էլ հասցեն" name="email"></p>
+<label for="password"> Գաղտնաբառ </label>
+<p><input type="password" placeholder="Գրեք ձեր գաղտնաբառը" name="password"></p>
+<label for="age"> Տարիք </label>
+<p> <input type="number" placeholder="Գրեք ձեր տարիքը" name="age" style="background-color: aquamarine;"> </p>
+<label for="date"> Ծննդյան ամսաթիվը </label> 
+<p> <input type="date" name="date"></p>
+<label for="gender" style="color: aqua;"> Ընտրեք ձեր սեռը</label>
+<p>Արական<input type="radio" value="Male" name="gender"> 
+Իգական <input type="radio" value="Female" name="gender">
+</p>
+<label for="hobbies"> Ընտրեք ձեր նախասիրությունները</label>
+<p> Ծրագրավորում<input type="checkbox" name="hobbies" value="ծրագրավորում"> 
+Դիզայն<input type="checkbox" name="hobbies" value="Դիզայն" > 
+Երաժշտություն<input type="checkbox" name="hobbies" value="Երաժշտություն"> 
+</p>
+<label for="lessons"> Ընտրեք դասընթացը</label>
+<p><select name="lessons">
+    <option>Ծրագրավորում</option>
+    <option>Դիզայն</option>
+    <option>Երաժշտություն</option>
+</select> </p>
+<label for="opinion">Գրեք ձեր կարծիքը</label>
+<p><textarea rows="5" cols="40" placeholder="Գրիր կարծիքդ" name="opinion"> </textarea></p>
+<button type="submit"> Ուղարկել </button>
+<button type="reset"> Մաքրել</button>
+</form>
+</body>
+</html> 

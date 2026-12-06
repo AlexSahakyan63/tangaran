@@ -1,0 +1,25 @@
+*{margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;}
+#DIV{height: 120vh;
+    width: 100%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpbSa8_RanojvNbTo8IvTbJOj9A2MyIzSJGlYuWVhOXA&s=10);
+    background-repeat: no-repeat;
+    background-size: 100%;}
+    #div1{height: 120vh;
+            width: 90%;
+            margin-left: 70px;
+          background-color: black;
+          opacity: 40%;
+        position: relative;}
+
+        #div2{
+            position: absolute;
+            left: 0;
+            top: 0;
+            opacity: 100%;
+            text-align: center;
+        }
+
+        #div2 p{margin-left: 10%;
+                margin-right: 10%;}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+    <body>
+        
+        <script>
+            let wheather = +prompt("Մուտքագրեք ջերմաստիճանը");
+            if (wheather>= 40 || wheather<=-30) {
+                console.log("Նշեք իրական ջերմաստիճանաը")
+            }
+           else if (wheather>=31) {
+                console.log("Շատ շոգ է")
+            }  else if (wheather>=21 && wheather<=30) {
+                console.log("Հիանալի ջերմաստիճան")
+            }else  if (wheather>=10 && wheather<=20) {
+                console.log("էլի ոչինչ")
+            }
+            else if(wheather>=0 && wheather<=9  ) {
+                console.log("Շատ ցուրտ է")
+            }
+            else if (wheather<0){
+                console.log("Սառնամանիք")
+            }
+         </script>
+
+    </body>
+</html>
